@@ -1,0 +1,33 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local databases and credentials
+*.db
+*.sqlite3
+credentials/
+credentials/*.json
+credentials/token.json
+credentials/oauth_state.json
+
+# Uploaded files and local runtime data
+uploads/*
+!uploads/.gitkeep
+
+# Test and editor artifacts
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+*.log
